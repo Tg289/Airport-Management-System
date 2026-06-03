@@ -23,3 +23,4 @@ Supports managing flights and passengers with a GUI interface and MySQL backend.
 5. Compile and run `Main.java.`
 
 updated in  June 2026
+updation completed
