@@ -17,7 +17,9 @@ Supports managing flights and passengers with a GUI interface and MySQL backend.
 
 ## Setup Instructions
 1. Clone the repository
-2. Add MySQL connector JAR to `lib/`
-3. Run `database.sql` in MySQL to create database and tables
+2. Add MySQL connector JAR to `lib/.`
+3. Run `database.sql` in MySQL to create the database and tables
 4. Update `config.properties` with your DB credentials
-5. Compile and run `Main.java`
+5. Compile and run `Main.java.`
+
+updated in  June 2026
